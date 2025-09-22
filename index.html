@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Prorata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator Prorata</h1>
+        <form id="prorataForm">
+            <label for="A">Jumlah Hari Layanan :</label>
+            <input type="number" id="A" required>
+
+            <label for="B">Jumlah Hari 1 Bulan :</label>
+            <input type="number" id="B" required>
+            
+            <label for="C">Biaya Abonemen :</label>
+            <input type="number" id="C" required>
+
+            <label for="D">Biaya Perangkat :</label>
+            <input type="number" id="D" required>
+
+            <label for="E">Biaya Admin :</label>
+            <input type="number" id="E" required>
+
+            <button type="submit">Hitung Prorata</button>
+        </form>
+        <div id="hasil"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
